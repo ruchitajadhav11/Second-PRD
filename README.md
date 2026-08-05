@@ -8,9 +8,9 @@ Welcome To Second PRD Readme File
 
 4.GitHub Username:https://github.com/ruchitajadhav11
 
-5.Requirement Number:
+5.Requirement Number:07
 
-6.Project Title:
+6.Project Title: Menu-Based Operator Explorer
 
 7.Repository URL:https://github.com/ruchitajadhav11/Second-PRD
 
