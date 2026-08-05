@@ -12,7 +12,7 @@ Welcome To Second PRD Readme File
 
 6.Project Title:
 
-7.Repository URL:
+7.Repository URL:https://github.com/ruchitajadhav11/Second-PRD
 
 8.Submission Time:
 
