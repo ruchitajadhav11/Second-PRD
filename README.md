@@ -14,6 +14,6 @@ Welcome To Second PRD Readme File
 
 7.Repository URL:https://github.com/ruchitajadhav11/Second-PRD
 
-8.Submission Time:
+8.Submission Time:7.00 pm
 
-9.Submission Status:
+9.Submission Status:Completed
